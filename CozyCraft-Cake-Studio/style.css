@@ -1,0 +1,182 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fffaf8;
+}
+
+/* NAVBAR */
+
+.navbar-brand {
+    color: #79516c;
+    font-size: 21px;
+}
+
+.nav-link {
+    font-weight: 500;
+    margin-left: 15px;
+}
+
+/* HERO */
+
+.main-hero {
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(rgba(80, 48, 70, 0.55),
+        rgba(80, 48, 70, 0.55)),
+        url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d")
+        center/cover;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.main-hero h1 {
+    font-size: clamp(32px, 5vw, 55px);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.main-hero p {
+    font-size: 19px;
+    margin-bottom: 28px;
+}
+
+.main-btn {
+    background: #fff;
+    color: #815b78;
+    border-radius: 30px;
+    padding: 13px 30px;
+    font-weight: bold;
+}
+
+.main-btn:hover {
+    background: #ead8e8;
+}
+
+/* STORE SECTION */
+
+.stores-section {
+    padding: 75px 0;
+}
+
+.stores-section h2 {
+    color: #805b77;
+    font-weight: bold;
+}
+
+.stores-section p {
+    color: #777;
+}
+
+.store-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    height: 100%;
+    transition: 0.3s;
+}
+
+.store-card:hover {
+    transform: translateY(-8px);
+}
+
+.store-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.store-content {
+    padding: 28px;
+    text-align: center;
+}
+
+.store-content h2 {
+    margin-bottom: 15px;
+}
+
+.store-content p {
+    line-height: 1.8;
+    min-height: 55px;
+}
+
+.crochet-btn,
+.cake-btn {
+    padding: 11px 25px;
+    border-radius: 25px;
+    color: white;
+    margin-top: 12px;
+}
+
+.crochet-btn {
+    background: #a77ab8;
+}
+
+.crochet-btn:hover {
+    background: #855a98;
+    color: white;
+}
+
+.cake-btn {
+    background: #d58b69;
+}
+
+.cake-btn:hover {
+    background: #b96f4e;
+    color: white;
+}
+
+/* ABOUT */
+
+.about-section {
+    background: #f5eaf2;
+    padding: 65px 20px;
+}
+
+.about-section h2 {
+    color: #805b77;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    color: #666;
+}
+
+/* FOOTER */
+
+.main-footer {
+    background: #443344;
+    color: white;
+    padding: 25px;
+}
+
+.main-footer p {
+    margin: 5px;
+}
+
+@media(max-width: 768px) {
+    .store-image {
+        height: 230px;
+    }
+
+    .main-hero {
+        min-height: 320px;
+    }
+}

@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+}
+
+.sidebar {
+    min-height: 100vh;
+    background: #28243b;
+    color: white;
+    padding: 25px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background: #51476b;
+}
+
+.dashboard-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}

@@ -1,0 +1,14 @@
+{
+    "name": "cozycraft-backend",
+    "version": "1.0.0",
+    "private": true,
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "cookie": "^2.0.2",
+        "dotenv": "^18.0.10",
+        "mysql2": "^3.26.1"
+    }
+}

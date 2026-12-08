@@ -1,0 +1,163 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaff;
+    color: #49394f;
+}
+
+.navbar {
+    background: #f1e5f7;
+    padding: 15px;
+}
+
+.navbar-brand {
+    color: #704b7e;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #49394f;
+    margin: 0 8px;
+}
+
+.nav-btn {
+    background: #89649a;
+    color: white;
+}
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 50px 9%;
+    background:
+        linear-gradient(90deg, rgba(255,248,255,.94), rgba(255,248,255,.25)),
+        url("https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1600")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 520px;
+}
+
+.tagline {
+    color: #9165a3;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.main-btn, .product-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #89649a;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 25px;
+}
+
+.main-btn:hover, .product-btn:hover {
+    background: #684879;
+    color: white;
+}
+
+.categories, .featured {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h1, .section-heading h2, .about h2 {
+    color: #704b7e;
+    font-weight: bold;
+}
+
+.category-card {
+    background: #f5edf8;
+    padding: 30px 15px;
+    border-radius: 18px;
+    text-align: center;
+    height: 100%;
+}
+
+.category-icon {
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(80,50,90,.12);
+    height: 100%;
+    transition: transform .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 18px;
+    text-align: center;
+}
+
+.product-info h5 {
+    font-weight: bold;
+}
+
+.product-info p {
+    color: #89649a;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.about {
+    background: #f1e5f7;
+    padding: 60px 15px;
+}
+
+.about p {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+footer {
+    background: #49394f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}

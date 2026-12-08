@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SweetSlice Login</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #ffe0eb, #ffc6a8);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial;
+        }
+
+        .login-box {
+            background: white;
+            padding: 35px;
+            border-radius: 20px;
+            width: 350px;
+            box-shadow: 0 5px 20px #e6b4a0;
+        }
+
+        h2 {
+            color: #d87565;
+            text-align: center;
+        }
+
+        .btn-custom {
+            background: #d87565;
+            color: white;
+            width: 100%;
+        }
+
+        .btn-custom:hover {
+            background: #bd5c4e;
+            color: white;
+        }
+    </style>
+</head>
+
+<body data-store="cakes">
+
+<div class="login-box">
+
+    <h2>🍰 SweetSlice</h2>
+    <h5 class="text-center mb-4">Welcome Back!</h5>
+
+    <form id="authForm" data-action="login">
+
+        <input type="email"
+               id="email"
+               class="form-control mb-3"
+               placeholder="Email Address"
+               autocomplete="off"
+               required>
+
+        <input type="password"
+               id="password"
+               class="form-control mb-3"
+               placeholder="Password"
+               autocomplete="off"
+               required>
+
+        <button class="btn btn-custom" type="submit">
+            Login
+        </button>
+
+    </form>
+
+    <p class="text-center mt-3">
+        New customer?
+        <a href="register.html">Create Account</a>
+    </p>
+
+    <p id="message" class="text-center"></p>
+
+</div>
+
+<script src="../CozyCraft-Cake-Studio/auth.js"></script>
+
+</body>
+</html>
